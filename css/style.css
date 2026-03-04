@@ -9,7 +9,7 @@
 header {
     background-image: url("../img/vaivorykste.jpg");
     background-repeat: no-repeat;
-    background-size: contain;
+    background-size: cover;
     height: 700px;
     color: aliceblue;
     text-transform: capitalize;
@@ -49,9 +49,10 @@ p {
 }
 
 .welcome {
-    background-color: rgb(235, 216, 47);
+    background-color: rgb(224, 203, 15);
     padding: 10px;
     text-align: center;
+
 }
 
 .pradzia {
@@ -101,7 +102,7 @@ img {
 }
 
 .pilka {
-    background-color: rgb(211, 210, 210);
+    background-color: rgb(209, 203, 203);
 }
 
 .icon {
@@ -109,8 +110,159 @@ img {
     height: 20px;
     display: flex;
     justify-content: space-evenly;
+    margin-left: 50%;
+
 }
 
 .articles {
     display: flex;
+}
+
+section p {
+    width: 50%;
+    display: flex;
+    margin-left: 25%;
+    padding: 20px;
+    justify-content: center;
+}
+
+section {
+    padding: 5%;
+}
+
+article p {
+    display: flex;
+    width: 100%;
+    margin-left: -1%;
+}
+
+.form {
+    display: flex;
+    justify-content: center;
+}
+
+input {
+    width: 300px;
+    height: 25px;
+}
+
+button {
+    margin-left: 10px;
+    width: 120px;
+    background-color: rgb(224, 176, 44);
+    border: 0px;
+    color: white;
+}
+
+footer {
+    height: 100px;
+    background-color: rgb(47, 13, 78);
+    display: flex;
+    justify-content: center;
+}
+
+footer .icon {
+    gap: 50px;
+    margin-left: 0;
+    margin-top: 25px;
+}
+
+@media(max-width:768px) {
+    
+
+    section p {
+        width: 85%;
+        margin-left: 10%;
+    }
+
+    figure {
+        display: flex;
+        width: 90%;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    figure img {
+        height: 260px;
+    }
+
+    .articles {
+        display: flex;
+        flex-direction: column;
+    }
+
+    input {
+        height: 35px;
+    }
+
+    section {
+        margin-top: 20px;
+    }
+
+}
+
+@media(max-width:576px) {
+    
+    
+
+    .logo {
+        font-size: 30px;
+        display: flex;
+        justify-content: center;
+        padding-top: 20px;
+        width: 100%;
+    }
+
+    nav ul {
+        display: flex;
+        justify-content: center;
+        width: 100%;
+        gap: 20px;
+        font-size: larger;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    h1 {
+        font-size: 50px;
+    }
+
+    header p {
+        margin-bottom: 40px;
+        font-size: 25px;
+    }
+
+    .welcome {
+        padding-left: 20px;
+        padding-right: 20px;
+        background-color: #ffff00b4;
+        border-radius: 8px;
+    }
+
+    h2 {
+        font-size: 34px;
+    }
+
+    section p {
+        width: 90%;
+        display: flex;
+        justify-content: center;
+        margin-bottom: 20px;
+    }
+
+    .form {
+        display: flex;
+        flex-wrap: wrap;
+        width: 95%;
+    }
+
+    button {
+        width: 70%;
+        margin-left: 0;
+        margin-top: 11px;
+        height: 35px;
+    }
 }
